@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <section class="contact section" id="contact">
+      <h2 class="section__title">contact <span>Me</span></h2>
+      <div class="contact__container container grid">
+        <form action="" class="contact__form grid" id="contact-form">
+          <div class="contact__group">
+             <label for="name" class="contact__label">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="user_name"
+              required
+              autocomplete="name"
+              class="contact__input"
+            />
+           
+          </div>
+
+          <div class="contact__group">
+              <label for="email" class="contact__label">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="user_email"
+              required
+              autocomplete="email"
+              class="contact__input"
+            />
+          
+          </div>
+
+          <div class="contact__group">
+              <label for="message" class="contact__label">Message</label>
+            <textarea
+              name="user_message"
+              required
+              id="message"
+              class="contact__input contact__area"
+            ></textarea>
+          
+          </div>
+          <button type="submit" class="contact__button button">
+            <span>Send massege</span>
+            <i class="ri-arrow-right-line"></i>
+          </button>
+          <p class="contact__message" id="contact-message">Message</p>
+        </form>
+
+        <div class="contact__contact grid">
+          <a href="mailto:jabarabdalla0@gmail.com" target="_blank" class="contact_line">
+            <div class="contactinfo">
+           <i class="ri-mail-line  contact__icon" ></i>
+
+           <div class="contact__text">
+          <h3 class="contact__title">Email</h3>
+          <address class="contact__address">jabarabdalla0@gmail.com</address>
+           </div>
+
+            </div>
+            <div class="contact__arrow">
+           <i class="ri-arrow-right-up-line"></i>
+            </div>
+          </a>
+
+
+
+
+                  <a href="tel:07510572447" target="_blank" class="contact_line">
+            <div class="contactinfo">
+           <i class="ri-phone-line  contact__icon" ></i>
+
+           <div class="contact__text">
+          <h3 class="contact__title">phon number</h3>
+          <address class="contact__address">+0751 0572447</address>
+           </div>
+
+            </div>
+            <div class="contact__arrow">
+           <i class="ri-arrow-right-up-line"></i>
+            </div>
+          </a>
+
+
+
+                  <a href="https://maps.app.goo.gl/dWwJf5Q3ZvdHRDX1A" target="_blank" class="contact_line">
+            <div class="contact__info">
+           <i class="ri-map-pin-line  contact__icon" ></i>
+
+           <div class="contact__text">
+          <h3 class="contact__title">Location</h3>
+          <address class="contact__address"></address>
+           </div>
+
+            </div>
+            <div class="contact__arrow">
+           <i class="ri-arrow-right-up-line"></i>
+            </div>
+          </a>
+      </div>
+    </section>
+
+<script src=""></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajex/lips/typed/js/2.1.0/typed.umd.min.js"></script>
+
+    
+   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

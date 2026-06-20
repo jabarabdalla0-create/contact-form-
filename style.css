@@ -1,0 +1,56 @@
+
+body{
+  background-color: 
+  rgb(1, 16, 24);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+  text-align: center;
+}
+.section__title{
+  
+  justify-content: center;
+}
+
+.contact__container{
+  row: gap 4rem; 
+
+}
+
+
+.contact__form{
+  position: relative;
+  row-gap: 1rem;
+
+}
+
+.contact__group{
+  margin: 40px;
+  padding: 12px 20px;
+}
+.contact__input{
+width: 40%;
+background:v var(--container-color);
+padding: 10px 10px;
+border: 0;
+border-radius: 5px;
+color: rgb(0, 0, 0);
+background-color: rgb(255, 255, 255);
+font-size: 1.1em;
+font-weight: bold;
+}
+
+
+button{
+  padding: 9px 15px;
+  font-size:larger;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: rgb(72, 135, 9);
+  border: 0;
+  border-radius: 6px;
+}
+
+button:hover{
+  background-color: rgb(134, 229, 38);
+  transition: 0.14s;
+}
